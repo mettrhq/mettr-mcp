@@ -63,7 +63,7 @@ Reading, always:
 
 | Tool | What it answers |
 |---|---|
-| `list_sites` | Your sites, their ids, time zones and the sources each can be read from |
+| `list_sites` | Your sites, their addresses (`team/site`, what every other tool takes; a domain works too), time zones and the sources each can be read from |
 | `get_realtime` | Who is online now, on which pages, from where, and the latest events |
 | `query_metrics` | A total against its usual, a series, a breakdown, movers, a funnel, journeys, retention, Web Vitals; also Google Search Console, revenue (MRR, churn, cohorts), package downloads and GitHub stars where connected |
 | `get_feed` | The events themselves, newest first, filtered |
