@@ -1,0 +1,17 @@
+{
+  "name": "mettr",
+  "owner": {
+    "name": "mettr",
+    "email": "support@mettr.app"
+  },
+  "metadata": {
+    "description": "mettr's plugin for Claude Code: its hosted MCP server and a skill that connects a project to mettr"
+  },
+  "plugins": [
+    {
+      "name": "mettr",
+      "source": "./",
+      "description": "Live analytics for your websites and SaaS: read who is on now, what they do and what broke, and connect a project to mettr"
+    }
+  ]
+}

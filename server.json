@@ -1,0 +1,30 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "app.mettr/mettr",
+    "title": "mettr",
+    "description": "Live analytics for sites and SaaS: who is on now, what they do, where they came from, what broke",
+    "version": "0.24.0",
+    "websiteUrl": "https://mettr.app/docs/mcp",
+    "repository": {
+        "url": "https://github.com/mettrhq/mettr-mcp",
+        "source": "github"
+    },
+    "icons": [
+        {
+            "src": "https://mettr.app/favicon.svg",
+            "mimeType": "image/svg+xml",
+            "sizes": ["any"]
+        },
+        {
+            "src": "https://mettr.app/icons/icon-512.png",
+            "mimeType": "image/png",
+            "sizes": ["512x512"]
+        }
+    ],
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mettr.app/mcp"
+        }
+    ]
+}

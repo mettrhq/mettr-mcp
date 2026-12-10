@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mettr": {
+      "type": "http",
+      "url": "https://mettr.app/mcp"
+    }
+  }
+}

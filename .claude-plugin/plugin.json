@@ -1,0 +1,15 @@
+{
+  "name": "mettr",
+  "version": "1.0.0",
+  "description": "Live analytics for your websites and SaaS in Claude Code: who is on now, what they do, where they came from, what broke; connect a project to mettr and read its numbers while you build.",
+  "author": {
+    "name": "mettr",
+    "email": "support@mettr.app",
+    "url": "https://mettr.app"
+  },
+  "homepage": "https://mettr.app/docs/mcp",
+  "repository": "https://github.com/mettrhq/mettr-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mettr.app/privacy",
+  "keywords": ["analytics", "web-analytics", "realtime", "events", "saas", "revenue", "search-console", "mcp"]
+}
