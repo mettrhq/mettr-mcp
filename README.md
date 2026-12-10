@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="96" height="96" alt="mettr"></p>
+<p align="center"><img src="https://mettr.app/icons/icon-512.png" width="96" height="96" alt="mettr"></p>
 
 # mettr MCP server
 
