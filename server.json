@@ -3,7 +3,7 @@
     "name": "app.mettr/mettr",
     "title": "mettr",
     "description": "Live analytics for sites and SaaS: who is on now, what they do, where they came from, what broke",
-    "version": "0.25.0",
+    "version": "0.26.0",
     "websiteUrl": "https://mettr.app/docs/mcp",
     "repository": {
         "url": "https://github.com/mettrhq/mettr-mcp",
