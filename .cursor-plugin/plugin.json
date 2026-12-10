@@ -11,5 +11,5 @@
   "repository": "https://github.com/mettrhq/mettr-mcp",
   "license": "MIT",
   "keywords": ["analytics", "web-analytics", "realtime", "events", "saas", "revenue", "search-console", "mcp"],
-  "logo": "assets/logo.svg"
+  "logo": "assets/logo.png"
 }
