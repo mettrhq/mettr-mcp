@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "mettr",
-      "source": "./",
+      "source": "./claude",
       "description": "Live analytics for your websites and SaaS: read who is on now, what they do and what broke, and connect a project to mettr"
     }
   ]

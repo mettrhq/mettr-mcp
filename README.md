@@ -6,7 +6,7 @@
 
 [mettr](https://mettr.app) is live analytics for websites and SaaS products: who is on a site right now, what they do (page views and the product's own events), where they came from and what broke, with no delay. Its MCP server lets an AI assistant read your sites' analytics and, if you allow it, build dashboards and alerts for you.
 
-This repository holds the setup notes, the [MCP Registry](https://registry.modelcontextprotocol.io) entry (`server.json`) and plugins for Cursor and Claude Code. The server itself is hosted: there is nothing to install or run.
+This repository holds the setup notes, the [MCP Registry](https://registry.modelcontextprotocol.io) entry (`server.json`) and plugins for Cursor (the repository's root) and Claude Code (`claude/`, which both share the skills of). The server itself is hosted: there is nothing to install or run.
 
 ```text
 https://mettr.app/mcp

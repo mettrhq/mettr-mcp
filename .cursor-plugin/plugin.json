@@ -1,7 +1,7 @@
 {
   "name": "mettr",
   "displayName": "mettr",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Live analytics for your websites and SaaS in Cursor: who is on now, what they do, where they came from, what broke; connect a project to mettr and read its numbers while you build.",
   "author": {
     "name": "mettr",
@@ -10,6 +10,16 @@
   "homepage": "https://mettr.app/docs/mcp",
   "repository": "https://github.com/mettrhq/mettr-mcp",
   "license": "MIT",
-  "keywords": ["analytics", "web-analytics", "realtime", "events", "saas", "revenue", "search-console", "mcp"],
-  "logo": "https://mettr.app/icons/icon-512.png"
+  "keywords": [
+    "analytics",
+    "web-analytics",
+    "realtime",
+    "events",
+    "saas",
+    "revenue",
+    "search-console",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "claude/skills"
 }
