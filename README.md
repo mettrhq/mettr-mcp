@@ -2,6 +2,8 @@
 
 # mettr MCP server
 
+[![mettr MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/app.mettr/mettr/badges/score.svg)](https://glama.ai/mcp/connectors/app.mettr/mettr)
+
 [mettr](https://mettr.app) is live analytics for websites and SaaS products: who is on a site right now, what they do (page views and the product's own events), where they came from and what broke, with no delay. Its MCP server lets an AI assistant read your sites' analytics and, if you allow it, build dashboards and alerts for you.
 
 This repository holds the setup notes, the [MCP Registry](https://registry.modelcontextprotocol.io) entry (`server.json`) and plugins for Cursor and Claude Code. The server itself is hosted: there is nothing to install or run.
@@ -97,6 +99,7 @@ The same as you on the dashboard, and no more: the sites of your teams, bots and
 - ARD manifest: [mettr.app/.well-known/ard.json](https://mettr.app/.well-known/ard.json)
 - OAuth: [mettr.app/.well-known/oauth-protected-resource/mcp](https://mettr.app/.well-known/oauth-protected-resource/mcp), Dynamic Client Registration, PKCE S256
 - Registry: `app.mettr/mettr`
+- Glama: [glama.ai/mcp/connectors/app.mettr/mettr](https://glama.ai/mcp/connectors/app.mettr/mettr)
 
 ## Support
 
