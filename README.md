@@ -26,7 +26,7 @@ Remote, Streamable HTTP. You sign in with OAuth the first time the assistant rea
 claude mcp add --transport http mettr https://mettr.app/mcp
 ```
 
-or as a plugin, with a skill that connects a project to mettr:
+or as a plugin, with its skills (below):
 
 ```text
 /plugin marketplace add mettrhq/mettr-mcp
@@ -77,6 +77,14 @@ Reading, always:
 Changing, with the box ticked: `save_layout`, `save_label`, `save_bot_rule`, `save_alert`, `save_goal`, `save_experiment`, `save_report`, `add_note`, `follow`, `create_site`, and `delete_*` / `unfollow` for what the app itself made. The full list, with what each takes: [mettr.app/docs/mcp](https://mettr.app/docs/mcp).
 
 Prompts: `weekly_review`, `explain_change`, `find_bots`, `set_up_alerts`, `connect_site`.
+
+The same jobs come as skills in the Claude Code and Cursor plugin, for clients that show no prompts:
+
+- `mettr-setup`: connect the project you are working in to mettr and check the first visit.
+- `mettr-weekly-review`: a site's last week against the week before, what moved and why.
+- `mettr-explain-change`: why a number rose or fell, and what carried the change.
+- `mettr-find-bots`: a wave of bots counted as people, and a narrow bot rule tried with `dry_run`.
+- `mettr-set-up-alerts`: a few alerts played back over last week, saved only once you agree.
 
 ## Things to ask
 

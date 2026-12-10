@@ -5,7 +5,7 @@
     "email": "support@mettr.app"
   },
   "metadata": {
-    "description": "mettr's plugin for Claude Code: its hosted MCP server and a skill that connects a project to mettr"
+    "description": "mettr's plugin for Claude Code: its hosted MCP server and skills to connect a project, review a week, explain a change, find bots and set up alerts"
   },
   "plugins": [
     {
