@@ -66,6 +66,7 @@ Reading, always:
 | `list_sites` | Your sites, their addresses (`team/site`, what every other tool takes; a domain works too), time zones and the sources each can be read from |
 | `get_realtime` | Who is online now, on which pages, from where, and the latest events |
 | `query_metrics` | A total against its usual, a series, a breakdown, movers, a funnel, journeys, retention, Web Vitals; also Google Search Console, revenue (MRR, churn, cohorts), package downloads and GitHub stars where connected |
+| `query_team` | Every site of a team added up (Pro): a total, a series, a stack or a breakdown, split or picked by site, MRR in the team's currency |
 | `get_feed` | The events themselves, newest first, filtered |
 | `get_user` | One signed-in user of a site by the site's own user id |
 | `get_notes` | What happened over a range: deploys, incidents, Google's updates, releases, anomalies |
