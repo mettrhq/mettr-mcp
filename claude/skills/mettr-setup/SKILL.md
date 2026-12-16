@@ -9,7 +9,7 @@ mettr is live analytics for websites and SaaS products. Its MCP server, `mettr`,
 
 1. Find the project's stack from its files: Laravel, Next.js or another Node server, Django, FastAPI or Flask, Rails, Go, WordPress, Statamic, or plain HTML.
 2. Call `list_sites`. If the site is there, use it. If not, call `create_site` with its name, its domains and its time zone; it answers the public key, the browser script's tag and the docs page of each SDK. If it is refused because the person did not allow changes, ask them to connect mettr again with **Also change your dashboards** ticked, or to add the site on mettr's own dashboard.
-3. Read the stack's docs page with `get_doc` (page `laravel`, `nextjs`, `node`, `python`, `ruby`, `go`, `php`, `wordpress`, `statamic` or `browser-script`) and follow it as it is written:
+3. Read the stack's docs page with `get_doc` (page `laravel`, `nextjs`, `node`, `python`, `ruby`, `go`, `rust`, `php`, `wordpress`, `statamic` or `browser-script`) and follow it as it is written:
    - any site: the script tag in the head of every page, through the shared layout;
    - a server SDK for the product's own events and errors. It needs a secret key, which mettr never gives an assistant: tell the person to make one in the site's settings on mettr (`create_site` answers where) and to set it on their server themselves. Never write a secret key into the project.
 4. Add one event the product cares about (a sign-up, a purchase) where it happens in the code, as the SDK's docs page shows.
